@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ev-charging-demand-agent"
+version = "0.1.0"
+description = "Short-Term Behaviour-Aware EV Charging Demand Forecasting (modular AI agent)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "pandas>=2.0.0",
+  "numpy>=1.23.0",
+  "scikit-learn>=1.3.0",
+  "xgboost>=2.0.0",
+  "matplotlib>=3.7.0",
+  "seaborn>=0.12.0",
+]
+
+[project.scripts]
+ev-charging-agent = "ev_charging_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
